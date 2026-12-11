@@ -1,13 +1,1 @@
-Considering that Garima is a fresher and this is her first real-world project, she demonstrates enthusiasm for learning and is willing to take on challenging tasks, which is appreciated.
 
-However, she currently requires considerable technical guidance and additional time to understand requirements, identify the appropriate implementation approach, and complete assigned tasks. 
-
-
-
-She needs to improve her requirement analysis skills, ask relevant questions during requirement discussions, and develop a clear understanding of the expected outcome before starting implementation.
-
-
- I would encourage her to use GitHub Copilot more effectively for requirement analysis, exploring implementation approaches, debugging, writing unit tests, and improving code quality. 
-
-
-Being at an early stage of her professional career, Garima is currently focused on developing her own technical skills and gaining practical project experience. She demonstrates a positive learning attitude and willingness to take on challenging assignments.
